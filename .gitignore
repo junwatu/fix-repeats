@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# videos, frames and RIFE downloads stay out of the repo
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.png
+plan*.json
+rife-ncnn-vulkan*/
